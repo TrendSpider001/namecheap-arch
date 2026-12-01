@@ -7,7 +7,7 @@ return [
     'encryption' => 'ssl',
 
     'username'   => 'info@americanarchstruct.com',
-    'password'   => 'Fjkfjrj123!@#',
+    'password'   => 'star123!@#',
 
     'from_email' => 'info@americanarchstruct.com',
     'from_name'  => 'American Arch Struct',
