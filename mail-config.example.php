@@ -13,7 +13,7 @@ return [
     'use_smtp' => true,
     'smtp' => [
         // Hostinger outgoing server (official): TLS on 587
-        'host' => 'smtp.hostinger.com',
+        'host' => 'mail.privateemail.com',
         'port' => 587,
         // Full email address of the mailbox, e.g. info@americanarchstruct.com
         'username' => 'info@americanarchstruct.com',
